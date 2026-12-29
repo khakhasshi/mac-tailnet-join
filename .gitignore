@@ -1,0 +1,8 @@
+.DS_Store
+*.pub
+*.key
+*.pem
+.env*
+*.txt
+*.local
+*.log
